@@ -1,8 +1,8 @@
-fastapi==0.114.0
+fastapi==0.104.1
 uvicorn[standard]==0.23.1
 python-dotenv==1.0.1
 passlib[bcrypt]==1.7.4
-pyjwt==2.10.1
-pydantic==2.3.0
-requests==2.32.0
-sqlalchemy==2.0.23
+pyjwt==2.8.0
+pydantic==1.10.12
+requests==2.31.0
+sqlalchemy==1.4.49
