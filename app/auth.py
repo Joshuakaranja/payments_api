@@ -5,11 +5,15 @@ from datetime import datetime, timedelta
 from jose import JWTError, jwt
 from passlib.context import CryptContext
 from app.schemas import UserCreate
+import os
+from dotenv import load_dotenv
+
+load_dotenv()
 
 router = APIRouter()
 
 # Configurations for JWT
-SECRET_KEY = "super_secret_key"  # Change in production
+SECRET_KEY = os.getenv("SECRET_KEY", "super_secret_key")  # Change in production
 ALGORITHM = "HS256"
 ACCESS_TOKEN_EXPIRE_MINUTES = 30
 
